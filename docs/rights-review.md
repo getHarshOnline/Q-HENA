@@ -8,7 +8,7 @@ The planned rights-and-notices manifest identifies the frozen HENA source, selec
 
 Review each proposed act on models and data separately from copyright in the repository. Permission to run a model, retain its outputs, evaluate, train, derive another model or publish data cannot be inferred from a code licence.
 
-Harsh or counsel records acceptance separately from the inventory, based on the evidenced grants and the proposed use. Check the [additions notice](../LICENSE-ADDITIONS.md) and [licence statement](../README.md#licence) against the exact release tree.
+Harsh or counsel records acceptance separately from the inventory, based on the grants the inventory documents and the proposed use. Check the [additions notice](../LICENSE-ADDITIONS.md) and [licence statement](../README.md#licence) against the exact release tree.
 
 ## Proposed record locations
 
@@ -19,4 +19,4 @@ Harsh or counsel records acceptance separately from the inventory, based on the 
 | `contracts/fixtures/rights/` | Required manifest and refusal cases |
 | `QHenaRightsAcceptanceV1` | Separate acceptance by Harsh or counsel |
 
-These records and schemas are planned and do not exist yet. RTEPL's selected policy is AGPL-3.0-or-later for material it controls. Establish each inherited component's actual grant and any unresolved exception before offering the release; the selected policy does not replace upstream terms or supply missing rights.
+These records and schemas are not built yet. RTEPL's selected policy is AGPL-3.0-or-later for material it controls. Establish each inherited component's actual grant and any unresolved exception before offering the release; the selected policy does not replace upstream terms or supply missing rights.

@@ -1,16 +1,16 @@
 # Working on Q-HENA
 
-Q-HENA investigates HENA's swarm idea on a quantum substrate, composing Q-MUON units through quantum routing, communication and entanglement-mediated memory. HENA supplies the classical design, Q-MUON the proposed quantum unit and MONAD the formal types. The current repository contains dependency re-exports and a draft paper; no quantum swarm or quantum advantage has been demonstrated here.
+Q-HENA investigates HENA's swarm idea on a quantum substrate, composing Q-MUON units through quantum routing, communication and entanglement-mediated memory. HENA supplies the classical design, Q-MUON the proposed quantum unit and MONAD the formal types. Today the repository holds dependency re-exports and a draft paper; the work in front of it is to build the quantum swarm and show whether it has any quantum advantage.
 
-Start with the [README](README.md), [build guide](docs/building.md) and [development guide](docs/index.md). Check the [kernel manifest](kernel/Cargo.toml) and [crate root](kernel/src/lib.rs) before treating a proposed interface as implemented.
+Start with the [README](README.md), [build guide](docs/building.md) and [development guide](docs/index.md). Check the [kernel manifest](kernel/Cargo.toml) and [crate root](kernel/src/lib.rs) before treating a proposed interface, such as the guide's restore modes and adaptation records, as implemented.
 
 ## Distinguish inheritance from dependencies
 
 HENA is the classical upstream that Q-HENA takes in by merge at each stage, not a current Cargo dependency. `kernel/` directly depends on MONAD, Q-MUON and Reckon. Reckon's repository, package and Rust import are `reckon`, `reckon-kernel` and `reckon_kernel`. `kernel/Cargo.toml` pins each to one commit of its GitHub repository, so a fresh clone builds alone.
 
-The quantum implementations will go in `kernel/qpu/`, which does not exist yet. The protocol headers still live under inherited `protos/hena/` paths and declare no swarm messages. The paper imports MONAD, Q-MUON and Q-HENA definitions; `paper/Q-HENA.tex` is the only paper master.
+The quantum implementations will go in `kernel/qpu/`, which does not exist yet. The protocol headers live under inherited `protos/hena/` paths and declare no swarm messages. The paper imports MONAD, Q-MUON and Q-HENA definitions; `paper/Q-HENA.tex` is the only paper master.
 
-Q-HENA would own its swarm store and recovery, with Reckon supplying the record protocol. Entanglement alone defines neither a message protocol nor a memory operation. Keep proposed preparations, interactions, measurements and recovery guarantees explicit, and include repeated preparation and failed attempts in comparisons. Restore-mode names and adaptation records in the guide are proposals, not working APIs. The classical and quantum paths remain distinct comparisons.
+Q-HENA would own its swarm store and recovery, with Reckon supplying the record protocol. Entanglement alone defines neither a message protocol nor a memory operation. Keep proposed preparations, interactions, measurements and recovery guarantees explicit, and include repeated preparation and failed attempts in comparisons. The classical and quantum paths remain distinct comparisons.
 
 ## Check the kernel crate and the paper
 
@@ -21,7 +21,7 @@ cargo check --manifest-path kernel/Cargo.toml
 (cd paper && make all && ./validate.sh)
 ```
 
-The Rust check compiles the kernel crate's dependency re-exports; there is no quantum-swarm behavioural test suite. The paper command typesets and validates `paper/Q-HENA.pdf`. Inspect the PDF, warnings and skipped checks; the rendered-text check requires `pdftotext`. These checks establish source integration and typesetting, not emergence, recovery or quantum advantage.
+The Rust check compiles the kernel crate's dependency re-exports, and the swarm has no behavioural tests yet. The paper command typesets and validates `paper/Q-HENA.pdf`. Inspect the PDF, warnings and skipped checks; the rendered-text check requires `pdftotext`. A passing run shows that the pinned sources compile together and the paper typesets, and says nothing about emergence, recovery or quantum advantage.
 
 <!-- BEGIN shared repository rules -->
 
