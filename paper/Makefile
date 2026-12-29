@@ -1,5 +1,5 @@
+# From MONAD's paper/Makefile (https://github.com/getHarshOnline/MONAD).
 # LaTeX build system for the paper. Selects the repository's own master.
-# Copied from MONAD's paper/Makefile (https://github.com/getHarshOnline/MONAD), which keeps the canonical copy.
 
 REPOSITORY_NAME := $(notdir $(abspath ..))
 ROOT_TEX := $(wildcard *.tex)
@@ -38,6 +38,9 @@ all: figures
 	fi
 	pdflatex -interaction=nonstopmode $(MASTER)
 	pdflatex -interaction=nonstopmode $(MASTER)
+	@if grep -Fq "Rerun to get cross-references right" "$(NAME).log"; then \
+		pdflatex -interaction=nonstopmode $(MASTER); \
+	fi
 
 quick:
 	pdflatex -interaction=nonstopmode $(MASTER)
@@ -71,7 +74,7 @@ figures:
 
 clean:
 	rm -f $(NAME).pdf $(NAME).aux $(NAME).bbl $(NAME).blg $(NAME).log \
-		$(NAME).out $(NAME).toc $(NAME).fls $(NAME).fdb_latexmk \
+		$(NAME).brf $(NAME).out $(NAME).toc $(NAME).fls $(NAME).fdb_latexmk \
 		figures/pdf/*.aux figures/pdf/*.log
 
 validate:

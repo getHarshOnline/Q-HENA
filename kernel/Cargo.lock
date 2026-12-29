@@ -182,8 +182,8 @@ checksum = "f8ca58f447f06ed17d5fc4043ce1b10dd205e060fb3ce5b979b8ed8e59ff3f79"
 
 [[package]]
 name = "monad-kernel"
-version = "0.1.0"
-source = "git+https://github.com/getHarshOnline/MONAD.git?rev=9f5347382f27c12ac8676e62c4e3d54e81f3c212#9f5347382f27c12ac8676e62c4e3d54e81f3c212"
+version = "0.1.1"
+source = "git+https://github.com/getHarshOnline/MONAD.git?rev=dc1ef28bfc2a54aec708698b63e4e12c87f20a60#dc1ef28bfc2a54aec708698b63e4e12c87f20a60"
 
 [[package]]
 name = "multimap"
@@ -374,7 +374,7 @@ checksum = "263a3f48f01e7309e857138bd47f785585b4a005e8e56c6d2824ce91195999c3"
 
 [[package]]
 name = "q-hena-kernel"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "monad-kernel",
  "q-muon-kernel",
@@ -383,8 +383,8 @@ dependencies = [
 
 [[package]]
 name = "q-muon-kernel"
-version = "0.1.0"
-source = "git+https://github.com/getHarshOnline/Q-MUON.git?rev=c04c8d6039ed7321342f4d6a8f7607d2aed06b7f#c04c8d6039ed7321342f4d6a8f7607d2aed06b7f"
+version = "0.1.1"
+source = "git+https://github.com/getHarshOnline/Q-MUON.git?rev=8ae6189d49e82a140658721c8025496f3a535f6d#8ae6189d49e82a140658721c8025496f3a535f6d"
 dependencies = [
  "monad-kernel",
 ]
@@ -400,8 +400,8 @@ dependencies = [
 
 [[package]]
 name = "reckon-kernel"
-version = "0.1.0"
-source = "git+https://github.com/getHarshOnline/reckon.git?rev=6ecb7f64a47256ebe950bd1e7ad40ad5d0020cbf#6ecb7f64a47256ebe950bd1e7ad40ad5d0020cbf"
+version = "0.1.1"
+source = "git+https://github.com/getHarshOnline/reckon.git?rev=0f5d776d90dfccd442775ed0d65ace3c0096ceda#0f5d776d90dfccd442775ed0d65ace3c0096ceda"
 dependencies = [
  "hashbrown 0.14.5",
  "parking_lot",

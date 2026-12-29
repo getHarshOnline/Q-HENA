@@ -4,7 +4,7 @@ Q-HENA asks how [HENA](https://causality.in/hena/) might work as a quantum swarm
 
 The [developer guide](docs/index.md) explains the proposed architecture and current source. For the research question and comparisons, read [Quantum collective computation](https://causality.in/q-hena/quantum-collective-computation/).
 
-The repository contains a Rust crate that re-exports MONAD, Q-MUON and Reckon, and a draft paper whose abstract is written.
+This fork of HENA contains a Rust crate that re-exports MONAD, Q-MUON and Reckon, and the abstract of a draft paper on the proposed quantum swarm.
 
 At each stage Q-HENA merges in HENA's classical work and reviews its quantum adaptation of the exact candidate it has merged; the classical kernel changes only where an integration point is needed.
 
@@ -27,4 +27,4 @@ Commercial use is permitted under the applicable licence. Alternative terms requ
 | [HENA](https://causality.in/hena/) | The classical swarm; this fork's upstream |
 | [Q-MUON](https://causality.in/q-muon/) | The quantum unit Q-HENA would compose; a kernel dependency |
 | [MONAD](https://causality.in/monad/) | The formal core; a kernel dependency |
-| [Reckon](https://causality.in/reckon/) | The Reckon laboratory, whose record protocol Q-HENA's store would speak; a kernel dependency |
+| [Reckon](https://causality.in/reckon/) | Q-HENA depends on Reckon’s kernel. Its planned store would use Reckon’s record protocol. |

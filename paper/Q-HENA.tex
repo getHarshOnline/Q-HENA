@@ -2,7 +2,7 @@
 
 \title{Q-HENA: Quantum HENA}
 \author{Harsh Joshi}
-\date{\today}
+\date{}
 
 \input{shared/monad/definitions}
 \input{shared/q-muon/definitions}
@@ -12,12 +12,10 @@
 \maketitle
 
 \begin{abstract}
-Quantum variant of HENA. A distributed quantum compute substrate where many
-quantum micro-units (Q-MUONs) interact via quantum communication channels
-and entanglement-mediated memory. Hierarchy emerges from quantum local rules.
+Two units start a joint operation. One restarts. Which parts of their work can the collective still use? Q-HENA asks whether local quantum operations, communication and memory shared through entanglement can support useful collective organisation. The comparison with HENA must include the cost of preparing the shared state again when a local checkpoint cannot restore it.
 \end{abstract}
 
-\noindent\textbf{Research proposal.} This abstract states the proposed architecture. The repository has no quantum-swarm implementation, demonstrated emergent hierarchy or demonstrated advantage.
+\noindent\textbf{Scope.} The crate re-exports MONAD, Q-MUON and Reckon. A working swarm, evidence of emergent hierarchy and a test of quantum advantage remain open.
 
 \bibliographystyle{plain}
 \bibliography{Q-HENA}

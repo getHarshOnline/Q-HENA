@@ -6,7 +6,7 @@ Start with the [README](README.md), [build guide](docs/building.md) and [develop
 
 ## Distinguish inheritance from dependencies
 
-HENA is the classical upstream that Q-HENA takes in by merge at each stage, not a current Cargo dependency. `kernel/` directly depends on MONAD, Q-MUON and Reckon. Reckon's repository, package and Rust import are `reckon`, `reckon-kernel` and `reckon_kernel`. `kernel/Cargo.toml` pins each to one commit of its GitHub repository, so a fresh clone builds alone.
+HENA is the classical upstream that Q-HENA takes in by merge at each stage, not a current Cargo dependency. `kernel/` directly depends on MONAD, Q-MUON and Reckon. Reckon's repository, package and Rust import are `reckon`, `reckon-kernel` and `reckon_kernel`. The [build guide](docs/building.md#check-the-kernel-crate) explains how the pinned Q-MUON revision keeps MONAD’s types consistent across both imports.
 
 The quantum implementations will go in `kernel/qpu/`, which does not exist yet. The protocol headers live under inherited `protos/hena/` paths and declare no swarm messages. The paper imports MONAD, Q-MUON and Q-HENA definitions; `paper/Q-HENA.tex` is the only paper master.
 
@@ -14,7 +14,7 @@ Q-HENA would own its swarm store and recovery, with Reckon supplying the record 
 
 ## Check the kernel crate and the paper
 
-Use Rust and Cargo, with network access for the first fetch of the pinned dependencies. Reckon's default Rust build keeps its Python binding disabled and supplies its Protocol Buffers compiler through Cargo; `PROTOC` can select a compiler explicitly. With the paper tools described in the build guide available, run from this repository's root:
+Use Rust and Cargo with the pinned sources available. Reckon's default Rust build keeps its Python binding disabled and supplies its Protocol Buffers compiler through Cargo; `PROTOC` can select a compiler explicitly. With the paper tools described in the build guide available, run from this repository's root:
 
 ```sh
 cargo check --manifest-path kernel/Cargo.toml
